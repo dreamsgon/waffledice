@@ -103,6 +103,28 @@ function applyPalette(shader, material, dieType, appearance) {
   `);
 }
 
+// Run after all registered material callbacks, including Dice Addiction's
+// Jelly and emission callbacks. These meshes already carry painted lighting.
+class BakedDiceSystem extends DiceSystem {
+  beforeShaderCompile(shader, material) {
+    super.beforeShaderCompile(shader, material);
+    if (!material.map || !(material.userData.diceAddictionEmission || material.userData.diceAddictionMaterial)) return;
+    shader.fragmentShader = shader.fragmentShader.replace("#include <opaque_fragment>", `
+      outgoingLight = min(max(outgoingLight - totalEmissiveRadiance, vec3(0.0)),
+                          diffuseColor.rgb * 1.55 + vec3(0.08));
+      #include <opaque_fragment>
+    `);
+    if (shader.uniforms.globalBloom) {
+      // DSN's compositor adds this buffer to the regular render. Only effect
+      // meshes need to illuminate the tray; the baked body occludes the glow.
+      const end = shader.fragmentShader.lastIndexOf("}");
+      shader.fragmentShader = shader.fragmentShader.slice(0,end) +
+        "if (globalBloom > 0.5) gl_FragColor.rgb = vec3(0.0);\n" + shader.fragmentShader.slice(end);
+    }
+    material.userData.shaderCacheKey = DiceSystem.generateHash(shader.fragmentShader + shader.vertexShader);
+  }
+}
+
 function sapphireGlints(shader) {
   // Facets are fixed in UV space. Their polished surfaces catch the moving
   // half-vector of the table light and camera as DSN rotates the die.
@@ -131,7 +153,7 @@ Hooks.once("diceSoNiceReady", (dice3d) => {
       name: texture, description: title, category: "Tideglass Dice Collection",
       background: set.body, foreground: set.ink, edge: set.edge, texture, material: "plastic",
     }));
-    const system = new DiceSystem(id, set.name);
+    const system = new BakedDiceSystem(id, set.name);
     system.addSettingSelect({
       id: "palette", name: "Color source", defaultValue: "studio",
       options: { studio: "Original artwork", appearance: "Dice So Nice appearance colors", custom: "Colors below" },
