@@ -1,5 +1,6 @@
 import { DiceSystem } from "../dice-so-nice/api.js";
 import { enableCrestEffect } from "./critical-effects.js";
+import { installCompletePresets } from "./complete-presets.js";
 
 const sets = new Map([
   ["poop-dice", { name: "Poop · Lucky Number Two", folder: "models/poop", body: "#784733", ink: "#fff3cf", edge: "#71c8b7" }],
@@ -16,6 +17,7 @@ const sets = new Map([
 ]);
 const colorParser = document.createElement("canvas").getContext("2d");
 const collectionGroup = "Dreamsgon Dice";
+installCompletePresets(sets);
 
 function resolveColor(value, sample, fallback) {
   const selected = Array.isArray(value) ? value[Math.floor(sample * value.length)] : value;
