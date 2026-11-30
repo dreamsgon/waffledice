@@ -10,6 +10,10 @@ One Foundry module adds eleven seven-piece sets for Dice So Nice. Each includes 
 2. Start Foundry and enable **Dice So Nice!** and **Tideglass Dice Collection** under **Manage Modules** in your world.
 3. In Dice So Nice, open **Appearance → Dice Presets (Faces)** and select **Tideglass**, **Voiceglass · ChatGPT**, **Kiln · Claude**, **Levina · Stormscale**, **Firedrake · Red Dragon**, **Ormin · Stormbough**, **Dr. Jacoby · Psionic Hand**, **Mechanus · Aegis of Mending**, **Graham · The Briny Deep**, **Waffle · Maple Breakfast**, or **Poop · Lucky Number Two**. Save.
 
+## Mix finishes with other dice
+
+In Dice So Nice **Appearance**, keep your preferred **Dice Presets (Faces)**. Choose a collection finish under **Theme** for its colors and texture, or choose **Custom** under **Theme** and pick a finish under **Texture** to use your own colors. These options work with standard dice and presets that accept native textures. Model-based presets can supply their own baked materials.
+
 ## Poop · Lucky Number Two
 
 A smiling pile of cocoa-colored clay sits on a mint porcelain badge. Tiny toilet rolls and flies share the numbered faces, framed by rounded mint tiles with a speckled, dimpled glaze. On a natural 1, a little toilet roll spins across the d20, leaving a trail of quilted, perforated tissue over the tiles. On a natural 20 three mint-winged flies circle the mascot as it hops off the badge, rebounds once, and lands. The preset gear controls the clay, numeral, and trim colors.

@@ -62,6 +62,9 @@ function applyPalette(shader, material, dieType, appearance) {
         if (all(equal(cell, kilnFaceCells.zw))) shift *= -1.0;
         else if (!all(equal(cell, kilnFaceCells.xy))) shift = vec2(0.0);
         vMapUv += shift;
+        #ifdef USE_EMISSIVEMAP
+          vEmissiveMapUv += shift;
+        #endif
         #ifdef USE_METALNESSMAP
           vMetalnessMapUv += shift;
         #endif
@@ -120,6 +123,14 @@ function sapphireGlints(shader) {
 Hooks.once("diceSoNiceReady", (dice3d) => {
   includeAppearanceInCache(dice3d.DiceFactory);
   for (const [id, set] of sets) {
+    const texture = "tideglass-finish-" + id;
+    const title = set.name + " finish";
+    dice3d.addTexture(texture, {
+      name: title, composite: "multiply", source: `modules/tideglass-dice/textures/${id}.webp`,
+    }).then(() => dice3d.addColorset({
+      name: texture, description: title, category: "Tideglass Dice Collection",
+      background: set.body, foreground: set.ink, edge: set.edge, texture, material: "plastic",
+    }));
     const system = new DiceSystem(id, set.name);
     system.addSettingSelect({
       id: "palette", name: "Color source", defaultValue: "studio",
