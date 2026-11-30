@@ -8,7 +8,7 @@ One Foundry module adds eleven seven-piece sets for Dice So Nice. Each includes 
 
 1. Close Foundry and extract **Tideglass-Dice.zip** into the Foundry user data folder under **Data/modules**. Allow the files to replace the earlier Tideglass release when upgrading. The manifest belongs at `Data/modules/tideglass-dice/module.json`.
 2. Start Foundry and enable **Dice So Nice!** and **Tideglass Dice Collection** under **Manage Modules** in your world.
-3. In Dice So Nice, open **Appearance → Dice Presets (Faces)** and select **Tideglass**, **Voiceglass · ChatGPT**, **Kiln · Claude**, **Levina · Stormscale**, **Firedrake · Red Dragon**, **Ormin · Stormbough**, **Dr. Jacoby · Psionic Hand**, **Mechanus · Aegis of Mending**, **Graham · The Briny Deep**, **Waffle · Maple Breakfast**, or **Poop · Lucky Number Two**. Save.
+3. In Dice So Nice, open **Appearance → Dice Presets (Faces)** and open **Dreamsgon Dice**. The first entry, **★ Complete set · Graham · The Briny Deep**, applies all seven Graham models from the Global tab. The complete sets include **Tideglass**, **Voiceglass · ChatGPT**, **Kiln · Claude**, **Levina · Stormscale**, **Firedrake · Red Dragon**, **Ormin · Stormbough**, **Dr. Jacoby · Psionic Hand**, **Mechanus · Aegis of Mending**, **Graham · The Briny Deep**, **Waffle · Maple Breakfast**, or **Poop · Lucky Number Two**. Save.
 
 ## Mix finishes with other dice
 

@@ -15,6 +15,7 @@ const sets = new Map([
   ["ormin-dice", { name: "Ormin · Stormbough", folder: "models/ormin", body: "#435636", ink: "#fdf0ca", edge: "#ac7d48" }],
 ]);
 const colorParser = document.createElement("canvas").getContext("2d");
+const collectionGroup = "Dreamsgon Dice";
 
 function resolveColor(value, sample, fallback) {
   const selected = Array.isArray(value) ? value[Math.floor(sample * value.length)] : value;
@@ -108,13 +109,24 @@ function applyPalette(shader, material, dieType, appearance) {
 class BakedDiceSystem extends DiceSystem {
   beforeShaderCompile(shader, material) {
     super.beforeShaderCompile(shader, material);
-    if (!material.map || !(material.userData.diceAddictionEmission || material.userData.diceAddictionMaterial)) return;
+    if (!material.map) return;
+    const externalGlow = Boolean(material.userData.diceAddictionEmission || material.userData.diceAddictionMaterial);
+    // The RGB surface map combines ink, roughness and trim. Give roughness a
+    // floor after sampling so bright tray lights make broad, soft highlights.
+    shader.fragmentShader = shader.fragmentShader.replace("#include <roughnessmap_fragment>", `
+      #include <roughnessmap_fragment>
+      roughnessFactor = max(roughnessFactor, 0.38);
+    `);
     shader.fragmentShader = shader.fragmentShader.replace("#include <opaque_fragment>", `
-      outgoingLight = min(max(outgoingLight - totalEmissiveRadiance, vec3(0.0)),
-                          diffuseColor.rgb * 1.55 + vec3(0.08));
+      float studioKey = max(dot(normal, normalize(vec3(-0.45, 0.65, 0.80))), 0.0);
+      vec3 studioFill = pow(max(diffuseColor.rgb, vec3(0.0)), vec3(0.85)) * (0.65 + 0.55 * studioKey);
+      vec3 trayLight = clamp(outgoingLight - totalEmissiveRadiance, vec3(0.0),
+                             diffuseColor.rgb * 1.55 + vec3(0.06));
+      outgoingLight = mix(trayLight, studioFill, 0.52)
+                    + ${externalGlow ? "vec3(0.0)" : "totalEmissiveRadiance"};
       #include <opaque_fragment>
     `);
-    if (shader.uniforms.globalBloom) {
+    if (externalGlow && shader.uniforms.globalBloom) {
       // DSN's compositor adds this buffer to the regular render. Only effect
       // meshes need to illuminate the tray; the baked body occludes the glow.
       const end = shader.fragmentShader.lastIndexOf("}");
@@ -130,7 +142,7 @@ function sapphireGlints(shader) {
   // half-vector of the table light and camera as DSN rotates the die.
   shader.fragmentShader = shader.fragmentShader.replace("#include <opaque_fragment>", `
     #if NUM_DIR_LIGHTS > 0 && defined(USE_NORMALMAP) && defined(USE_ROUGHNESSMAP)
-      float flake = 1.0 - smoothstep(0.10, 0.33, roughnessFactor);
+      float flake = 1.0 - smoothstep(0.10, 0.33, texture2D(roughnessMap, vRoughnessMapUv).g);
       vec3 eye = isOrthographic ? vec3(0.0,0.0,1.0) : normalize(vViewPosition);
       vec3 halfway = normalize(directionalLights[0].direction + eye);
       float alignment = max(dot(normal, halfway), 0.0);
@@ -148,12 +160,13 @@ Hooks.once("diceSoNiceReady", (dice3d) => {
     const texture = "tideglass-finish-" + id;
     const title = set.name + " finish";
     dice3d.addTexture(texture, {
-      name: title, composite: "multiply", source: `modules/tideglass-dice/textures/${id}.webp`,
+      name: collectionGroup + " · " + title, composite: "multiply", source: `modules/tideglass-dice/textures/${id}.webp`,
     }).then(() => dice3d.addColorset({
-      name: texture, description: title, category: "Tideglass Dice Collection",
+      name: texture, description: title, category: collectionGroup,
       background: set.body, foreground: set.ink, edge: set.edge, texture, material: "plastic",
     }));
-    const system = new BakedDiceSystem(id, set.name);
+    const label = (id === "graham-dice" ? "★ Complete set · " : "Complete set · ") + set.name;
+    const system = new BakedDiceSystem(id, label, "default", collectionGroup);
     system.addSettingSelect({
       id: "palette", name: "Color source", defaultValue: "studio",
       options: { studio: "Original artwork", appearance: "Dice So Nice appearance colors", custom: "Colors below" },
@@ -190,7 +203,7 @@ Hooks.once("diceSoNiceReady", (dice3d) => {
     ["clawd-only", "Claude faces · Claw’d 20 only", "1", claw],
     ["claude-star-only", "Claude faces · Star 1 only", star, "20"],
   ]) {
-    dice3d.addSystem(new DiceSystem(id, name));
+    dice3d.addSystem(new DiceSystem(id, "D20 face · " + name, "default", collectionGroup));
     const labels = Array.from({ length: 20 }, (_, i) => String(i + 1));
     labels[0] = low;
     labels[19] = high;
