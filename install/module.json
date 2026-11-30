@@ -1,0 +1,28 @@
+{
+  "id": "tideglass-dice",
+  "title": "Tideglass Dice Collection",
+  "description": "Eleven color-customizable dice sets. On a natural 1, Maple Breakfast sends its butter pat skidding into a puddle of syrup and Lucky Number Two unrolls toilet paper.",
+  "version": "1.18.1",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "13.350",
+    "maximum": "14"
+  },
+  "relationships": {
+    "requires": [
+      {
+        "id": "dice-so-nice",
+        "type": "module",
+        "compatibility": {
+          "minimum": "5.1.8"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "tideglass.js"
+  ],
+  "url": "https://github.com/enigma998/waffledice",
+  "manifest": "https://github.com/dreamsgon/waffledice/releases/latest/download/module.json",
+  "download": "https://github.com/dreamsgon/waffledice/releases/download/v1.18.1/Tideglass-Dice.zip"
+}
