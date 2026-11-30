@@ -1,12 +1,14 @@
 # Tideglass Dice Collection
 
+**AI disclosure. These dice were made with AI**, including AI-assisted artwork, textures, Blender modeling, and code.
+
 One Foundry module adds eleven seven-piece sets for Dice So Nice. Each includes a d4, d6, d8, d10, percentile tens die, d12, and d20. Read the d4 at its upper point.
 
 **Tideglass** has marine agate, brass edges, and an ivory scallop over the natural 20. **Voiceglass · ChatGPT** is a fan-made voice-mode design. A beveled graphite frame holds each recessed cloud-enamel panel. The d6 has conversation bubbles, the low faces carry prompt cursors, and the natural 20 carries a five-bar voice engraving and the ChatGPT name.
 
 ## Install or upgrade
 
-1. Close Foundry and extract **Tideglass-Dice.zip** into the Foundry user data folder under **Data/modules**. Allow the files to replace the earlier Tideglass release when upgrading. The manifest belongs at `Data/modules/tideglass-dice/module.json`.
+1. In Foundry Setup, open **Add-on Modules → Install Module** and paste the manifest URL `https://raw.githubusercontent.com/dreamsgon/waffledice/main/install/module.json`. For manual installation, extract **Tideglass-Dice.zip** into **Data/modules**.
 2. Start Foundry and enable **Dice So Nice!** and **Tideglass Dice Collection** under **Manage Modules** in your world.
 3. Open **Dice So Nice → Appearance**. At the top, choose **Complete preset → Dreamsgon Dice**, select a set and click **Save**. This loads its seven modeled faces, studio palette, matching finish and built-in roll effects together. For Graham, select **Graham · The Briny Deep**. You can still mix individual faces and finishes with the controls below.
 

@@ -1,14 +1,29 @@
-# waffledice
-Dice for FoundryVTT by us
+# Waffledice
 
-## Install Tideglass Dice Collection
+A collection of tabletop projects. Each entry has its own guide, previews, and installation instructions.
 
-In Foundry Setup, open **Add-on Modules → Install Module**, paste the following Manifest URL, then click **Install**.
+| Project | Platform | What you get |
+| --- | --- | --- |
+| [Dreamsgon Dice](docs/tideglass-dice/README.md) | Foundry VTT · Dice So Nice | Eleven complete seven-piece sets, reusable finishes, and character-specific roll effects. |
 
-https://github.com/dreamsgon/waffledice/releases/latest/download/module.json
+## Dreamsgon Dice
 
-Enable **Dice So Nice!** and **Tideglass Dice Collection** in your world. Select a set under Dice So Nice appearance settings. The module includes all eleven seven-piece sets.
+**AI disclosure. These dice were made with AI.** AI tools helped create the artwork and textures, build the models in Blender, and write the Foundry integration and animations.
 
-The manifest accepts Foundry 12 through 14. Use Dice So Nice 5.1.8 for Foundry 12, a compatible 5.x release for Foundry 13, and a compatible 6.x release for Foundry 14. The collection was renderer-tested with Dice So Nice 5.1.8. Full world testing on Foundry 12 and 14 is pending.
+![Graham’s seven plum and gold dice in the Dice So Nice renderer, with a turquoise tentacle on the d20](docs/tideglass-dice/graham-tabletop.png)
 
-The installer manifest is also in [install/module.json](install/module.json).
+Graham’s tentacles reach out on a natural 20. Waffle has its own way of rolling a natural 1.
+
+![A butter pat has slid off the waffle d20 and splashed into a puddle of maple syrup](docs/tideglass-dice/waffle-natural-one.webp)
+
+### Install in Foundry
+
+1. Open **Setup → Add-on Modules → Install Module** and paste the manifest URL below.
+2. Enable **Dice So Nice!** and **Tideglass Dice Collection** in your world.
+3. Open **Dice So Nice → Appearance → Complete preset**. Choose any of the eleven sets under **Dreamsgon Dice**, then click **Save**.
+
+```text
+https://raw.githubusercontent.com/dreamsgon/waffledice/main/install/module.json
+```
+
+[Browse all eleven sets and their roll effects](docs/tideglass-dice/README.md) · [Module files](tideglass-dice/) · [Installer manifest](install/module.json)
