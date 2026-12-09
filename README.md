@@ -5,6 +5,7 @@ A collection of tabletop projects. Each entry has its own guide, previews, and i
 | Project | Platform | What you get |
 | --- | --- | --- |
 | [Dreamsgon Dice](docs/tideglass-dice/README.md) | Foundry VTT · Dice So Nice | Eleven complete seven-piece sets, reusable finishes, and character-specific roll effects. |
+| [Mass Effect Dice Collection](https://github.com/dreamsgon/mass-effect-dice) | Foundry VTT · Dice So Nice | Fifteen seven-piece sets with natural-20 animations, from Wrex’s charge to Joker’s Normandy flyby. [Foundry installer manifest](https://github.com/dreamsgon/mass-effect-dice/releases/latest/download/module.json) |
 
 ## Dreamsgon Dice
 
