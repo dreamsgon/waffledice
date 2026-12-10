@@ -1,0 +1,83 @@
+[
+  {
+    "theme": "dagon",
+    "natural20Size": 235,
+    "previousSize": 156,
+    "otherFacesSize": 96,
+    "otherFacesPreviousSize": 53,
+    "symbolClearance": 6.77,
+    "numberClear": true
+  },
+  {
+    "theme": "sheogorath",
+    "natural20Size": 243,
+    "previousSize": 156,
+    "otherFacesSize": 96,
+    "otherFacesPreviousSize": 53,
+    "symbolClearance": 6.1,
+    "numberClear": true
+  },
+  {
+    "theme": "oblivion",
+    "natural20Size": 203,
+    "previousSize": 156,
+    "otherFacesSize": 96,
+    "otherFacesPreviousSize": 53,
+    "symbolClearance": 7.82,
+    "numberClear": true
+  },
+  {
+    "theme": "imperial-red",
+    "natural20Size": 288,
+    "previousSize": 156,
+    "otherFacesSize": 96,
+    "otherFacesPreviousSize": 53,
+    "symbolClearance": 7.32,
+    "numberClear": true
+  },
+  {
+    "theme": "stormcloak",
+    "natural20Size": 247,
+    "previousSize": 156,
+    "otherFacesSize": 96,
+    "otherFacesPreviousSize": 53,
+    "symbolClearance": 5.37,
+    "numberClear": true
+  },
+  {
+    "theme": "morrowind",
+    "natural20Size": 220,
+    "previousSize": 156,
+    "otherFacesSize": 96,
+    "otherFacesPreviousSize": 53,
+    "symbolClearance": 5.93,
+    "numberClear": true
+  },
+  {
+    "theme": "molag-bal",
+    "natural20Size": 306,
+    "previousSize": 156,
+    "otherFacesSize": 96,
+    "otherFacesPreviousSize": 53,
+    "symbolClearance": 7.7,
+    "numberClear": true
+  },
+  {
+    "theme": "skyrim-nord",
+    "natural20Size": 232,
+    "previousSize": 156,
+    "otherFacesSize": 96,
+    "otherFacesPreviousSize": 53,
+    "symbolClearance": 8.31,
+    "numberClear": true
+  },
+  {
+    "theme": "dragons",
+    "natural20Size": 237,
+    "previousSize": 156,
+    "otherFacesSize": 96,
+    "otherFacesPreviousSize": 53,
+    "symbolClearance": 6.46,
+    "numberClear": true
+  }
+]

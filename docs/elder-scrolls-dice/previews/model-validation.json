@@ -1,0 +1,577 @@
+{
+  "dsn": "6.4.6",
+  "models": 63,
+  "mappedFaces": 630,
+  "forcedResultRotations": 3555,
+  "results": [
+    {
+      "theme": "dagon",
+      "die": "d4",
+      "faces": 4,
+      "rotations": 6,
+      "triangles": 2896,
+      "font": "Deadlands Cut",
+      "sculpt": "Jagged Deadlands armor"
+    },
+    {
+      "theme": "dagon",
+      "die": "d6",
+      "faces": 6,
+      "rotations": 15,
+      "triangles": 4236,
+      "font": "Deadlands Cut",
+      "sculpt": "Jagged Deadlands armor"
+    },
+    {
+      "theme": "dagon",
+      "die": "d8",
+      "faces": 8,
+      "rotations": 28,
+      "triangles": 4232,
+      "font": "Deadlands Cut",
+      "sculpt": "Jagged Deadlands armor"
+    },
+    {
+      "theme": "dagon",
+      "die": "d10",
+      "faces": 10,
+      "rotations": 45,
+      "triangles": 6020,
+      "font": "Deadlands Cut",
+      "sculpt": "Jagged Deadlands armor"
+    },
+    {
+      "theme": "dagon",
+      "die": "d100",
+      "faces": 10,
+      "rotations": 45,
+      "triangles": 6020,
+      "font": "Deadlands Cut",
+      "sculpt": "Jagged Deadlands armor"
+    },
+    {
+      "theme": "dagon",
+      "die": "d12",
+      "faces": 12,
+      "rotations": 66,
+      "triangles": 8256,
+      "font": "Deadlands Cut",
+      "sculpt": "Jagged Deadlands armor"
+    },
+    {
+      "theme": "dagon",
+      "die": "d20",
+      "faces": 20,
+      "rotations": 190,
+      "triangles": 8240,
+      "font": "Deadlands Cut",
+      "sculpt": "Jagged Deadlands armor"
+    },
+    {
+      "theme": "sheogorath",
+      "die": "d4",
+      "faces": 4,
+      "rotations": 6,
+      "triangles": 7556,
+      "font": "Almendra SC",
+      "sculpt": "Asymmetric butterfly filigree"
+    },
+    {
+      "theme": "sheogorath",
+      "die": "d6",
+      "faces": 6,
+      "rotations": 15,
+      "triangles": 13784,
+      "font": "Almendra SC",
+      "sculpt": "Asymmetric butterfly filigree"
+    },
+    {
+      "theme": "sheogorath",
+      "die": "d8",
+      "faces": 8,
+      "rotations": 28,
+      "triangles": 13952,
+      "font": "Almendra SC",
+      "sculpt": "Asymmetric butterfly filigree"
+    },
+    {
+      "theme": "sheogorath",
+      "die": "d10",
+      "faces": 10,
+      "rotations": 45,
+      "triangles": 22200,
+      "font": "Almendra SC",
+      "sculpt": "Asymmetric butterfly filigree"
+    },
+    {
+      "theme": "sheogorath",
+      "die": "d100",
+      "faces": 10,
+      "rotations": 45,
+      "triangles": 22200,
+      "font": "Almendra SC",
+      "sculpt": "Asymmetric butterfly filigree"
+    },
+    {
+      "theme": "sheogorath",
+      "die": "d12",
+      "faces": 12,
+      "rotations": 66,
+      "triangles": 32468,
+      "font": "Almendra SC",
+      "sculpt": "Asymmetric butterfly filigree"
+    },
+    {
+      "theme": "sheogorath",
+      "die": "d20",
+      "faces": 20,
+      "rotations": 190,
+      "triangles": 33140,
+      "font": "Almendra SC",
+      "sculpt": "Asymmetric butterfly filigree"
+    },
+    {
+      "theme": "oblivion",
+      "die": "d4",
+      "faces": 4,
+      "rotations": 6,
+      "triangles": 3348,
+      "font": "Pirata One",
+      "sculpt": "Gate buttresses and pointed arches"
+    },
+    {
+      "theme": "oblivion",
+      "die": "d6",
+      "faces": 6,
+      "rotations": 15,
+      "triangles": 4880,
+      "font": "Pirata One",
+      "sculpt": "Gate buttresses and pointed arches"
+    },
+    {
+      "theme": "oblivion",
+      "die": "d8",
+      "faces": 8,
+      "rotations": 28,
+      "triangles": 4876,
+      "font": "Pirata One",
+      "sculpt": "Gate buttresses and pointed arches"
+    },
+    {
+      "theme": "oblivion",
+      "die": "d10",
+      "faces": 10,
+      "rotations": 45,
+      "triangles": 6920,
+      "font": "Pirata One",
+      "sculpt": "Gate buttresses and pointed arches"
+    },
+    {
+      "theme": "oblivion",
+      "die": "d100",
+      "faces": 10,
+      "rotations": 45,
+      "triangles": 6920,
+      "font": "Pirata One",
+      "sculpt": "Gate buttresses and pointed arches"
+    },
+    {
+      "theme": "oblivion",
+      "die": "d12",
+      "faces": 12,
+      "rotations": 66,
+      "triangles": 9476,
+      "font": "Pirata One",
+      "sculpt": "Gate buttresses and pointed arches"
+    },
+    {
+      "theme": "oblivion",
+      "die": "d20",
+      "faces": 20,
+      "rotations": 190,
+      "triangles": 9460,
+      "font": "Pirata One",
+      "sculpt": "Gate buttresses and pointed arches"
+    },
+    {
+      "theme": "imperial-red",
+      "die": "d4",
+      "faces": 4,
+      "rotations": 6,
+      "triangles": 4136,
+      "font": "Cinzel Decorative Bold",
+      "sculpt": "Laurel and ruby fillets"
+    },
+    {
+      "theme": "imperial-red",
+      "die": "d6",
+      "faces": 6,
+      "rotations": 15,
+      "triangles": 5896,
+      "font": "Cinzel Decorative Bold",
+      "sculpt": "Laurel and ruby fillets"
+    },
+    {
+      "theme": "imperial-red",
+      "die": "d8",
+      "faces": 8,
+      "rotations": 28,
+      "triangles": 5892,
+      "font": "Cinzel Decorative Bold",
+      "sculpt": "Laurel and ruby fillets"
+    },
+    {
+      "theme": "imperial-red",
+      "die": "d10",
+      "faces": 10,
+      "rotations": 45,
+      "triangles": 8240,
+      "font": "Cinzel Decorative Bold",
+      "sculpt": "Laurel and ruby fillets"
+    },
+    {
+      "theme": "imperial-red",
+      "die": "d100",
+      "faces": 10,
+      "rotations": 45,
+      "triangles": 8240,
+      "font": "Cinzel Decorative Bold",
+      "sculpt": "Laurel and ruby fillets"
+    },
+    {
+      "theme": "imperial-red",
+      "die": "d12",
+      "faces": 12,
+      "rotations": 66,
+      "triangles": 11176,
+      "font": "Cinzel Decorative Bold",
+      "sculpt": "Laurel and ruby fillets"
+    },
+    {
+      "theme": "imperial-red",
+      "die": "d20",
+      "faces": 20,
+      "rotations": 190,
+      "triangles": 11160,
+      "font": "Cinzel Decorative Bold",
+      "sculpt": "Laurel and ruby fillets"
+    },
+    {
+      "theme": "stormcloak",
+      "die": "d4",
+      "faces": 4,
+      "rotations": 6,
+      "triangles": 1848,
+      "font": "Windhelm Iron",
+      "sculpt": "Stitched straps and silver buckles"
+    },
+    {
+      "theme": "stormcloak",
+      "die": "d6",
+      "faces": 6,
+      "rotations": 15,
+      "triangles": 2840,
+      "font": "Windhelm Iron",
+      "sculpt": "Stitched straps and silver buckles"
+    },
+    {
+      "theme": "stormcloak",
+      "die": "d8",
+      "faces": 8,
+      "rotations": 28,
+      "triangles": 2836,
+      "font": "Windhelm Iron",
+      "sculpt": "Stitched straps and silver buckles"
+    },
+    {
+      "theme": "stormcloak",
+      "die": "d10",
+      "faces": 10,
+      "rotations": 45,
+      "triangles": 4160,
+      "font": "Windhelm Iron",
+      "sculpt": "Stitched straps and silver buckles"
+    },
+    {
+      "theme": "stormcloak",
+      "die": "d100",
+      "faces": 10,
+      "rotations": 45,
+      "triangles": 4160,
+      "font": "Windhelm Iron",
+      "sculpt": "Stitched straps and silver buckles"
+    },
+    {
+      "theme": "stormcloak",
+      "die": "d12",
+      "faces": 12,
+      "rotations": 66,
+      "triangles": 5816,
+      "font": "Windhelm Iron",
+      "sculpt": "Stitched straps and silver buckles"
+    },
+    {
+      "theme": "stormcloak",
+      "die": "d20",
+      "faces": 20,
+      "rotations": 190,
+      "triangles": 5800,
+      "font": "Windhelm Iron",
+      "sculpt": "Stitched straps and silver buckles"
+    },
+    {
+      "theme": "morrowind",
+      "die": "d4",
+      "faces": 4,
+      "rotations": 6,
+      "triangles": 2104,
+      "font": "Uncial Antiqua",
+      "sculpt": "Layered chitin and turquoise"
+    },
+    {
+      "theme": "morrowind",
+      "die": "d6",
+      "faces": 6,
+      "rotations": 15,
+      "triangles": 3288,
+      "font": "Uncial Antiqua",
+      "sculpt": "Layered chitin and turquoise"
+    },
+    {
+      "theme": "morrowind",
+      "die": "d8",
+      "faces": 8,
+      "rotations": 28,
+      "triangles": 3308,
+      "font": "Uncial Antiqua",
+      "sculpt": "Layered chitin and turquoise"
+    },
+    {
+      "theme": "morrowind",
+      "die": "d10",
+      "faces": 10,
+      "rotations": 45,
+      "triangles": 4880,
+      "font": "Uncial Antiqua",
+      "sculpt": "Layered chitin and turquoise"
+    },
+    {
+      "theme": "morrowind",
+      "die": "d100",
+      "faces": 10,
+      "rotations": 45,
+      "triangles": 4880,
+      "font": "Uncial Antiqua",
+      "sculpt": "Layered chitin and turquoise"
+    },
+    {
+      "theme": "morrowind",
+      "die": "d12",
+      "faces": 12,
+      "rotations": 66,
+      "triangles": 6840,
+      "font": "Uncial Antiqua",
+      "sculpt": "Layered chitin and turquoise"
+    },
+    {
+      "theme": "morrowind",
+      "die": "d20",
+      "faces": 20,
+      "rotations": 190,
+      "triangles": 6920,
+      "font": "Uncial Antiqua",
+      "sculpt": "Layered chitin and turquoise"
+    },
+    {
+      "theme": "molag-bal",
+      "die": "d4",
+      "faces": 4,
+      "rotations": 6,
+      "triangles": 7842,
+      "font": "Coldharbour Links",
+      "sculpt": "Interlocked soul-iron chains"
+    },
+    {
+      "theme": "molag-bal",
+      "die": "d6",
+      "faces": 6,
+      "rotations": 15,
+      "triangles": 14078,
+      "font": "Coldharbour Links",
+      "sculpt": "Interlocked soul-iron chains"
+    },
+    {
+      "theme": "molag-bal",
+      "die": "d8",
+      "faces": 8,
+      "rotations": 28,
+      "triangles": 14074,
+      "font": "Coldharbour Links",
+      "sculpt": "Interlocked soul-iron chains"
+    },
+    {
+      "theme": "molag-bal",
+      "die": "d10",
+      "faces": 10,
+      "rotations": 45,
+      "triangles": 22390,
+      "font": "Coldharbour Links",
+      "sculpt": "Interlocked soul-iron chains"
+    },
+    {
+      "theme": "molag-bal",
+      "die": "d100",
+      "faces": 10,
+      "rotations": 45,
+      "triangles": 22390,
+      "font": "Coldharbour Links",
+      "sculpt": "Interlocked soul-iron chains"
+    },
+    {
+      "theme": "molag-bal",
+      "die": "d12",
+      "faces": 12,
+      "rotations": 66,
+      "triangles": 32786,
+      "font": "Coldharbour Links",
+      "sculpt": "Interlocked soul-iron chains"
+    },
+    {
+      "theme": "molag-bal",
+      "die": "d20",
+      "faces": 20,
+      "rotations": 190,
+      "triangles": 32770,
+      "font": "Coldharbour Links",
+      "sculpt": "Interlocked soul-iron chains"
+    },
+    {
+      "theme": "skyrim-nord",
+      "die": "d4",
+      "faces": 4,
+      "rotations": 6,
+      "triangles": 7438,
+      "font": "Metamorphous",
+      "sculpt": "Interwoven Atmoran cable"
+    },
+    {
+      "theme": "skyrim-nord",
+      "die": "d6",
+      "faces": 6,
+      "rotations": 15,
+      "triangles": 13470,
+      "font": "Metamorphous",
+      "sculpt": "Interwoven Atmoran cable"
+    },
+    {
+      "theme": "skyrim-nord",
+      "die": "d8",
+      "faces": 8,
+      "rotations": 28,
+      "triangles": 13466,
+      "font": "Metamorphous",
+      "sculpt": "Interwoven Atmoran cable"
+    },
+    {
+      "theme": "skyrim-nord",
+      "die": "d10",
+      "faces": 10,
+      "rotations": 45,
+      "triangles": 21510,
+      "font": "Metamorphous",
+      "sculpt": "Interwoven Atmoran cable"
+    },
+    {
+      "theme": "skyrim-nord",
+      "die": "d100",
+      "faces": 10,
+      "rotations": 45,
+      "triangles": 21510,
+      "font": "Metamorphous",
+      "sculpt": "Interwoven Atmoran cable"
+    },
+    {
+      "theme": "skyrim-nord",
+      "die": "d12",
+      "faces": 12,
+      "rotations": 66,
+      "triangles": 31566,
+      "font": "Metamorphous",
+      "sculpt": "Interwoven Atmoran cable"
+    },
+    {
+      "theme": "skyrim-nord",
+      "die": "d20",
+      "faces": 20,
+      "rotations": 190,
+      "triangles": 31550,
+      "font": "Metamorphous",
+      "sculpt": "Interwoven Atmoran cable"
+    },
+    {
+      "theme": "dragons",
+      "die": "d4",
+      "faces": 4,
+      "rotations": 6,
+      "triangles": 3736,
+      "font": "Dovah Claw",
+      "sculpt": "Overlapping scales and swept horns"
+    },
+    {
+      "theme": "dragons",
+      "die": "d6",
+      "faces": 6,
+      "rotations": 15,
+      "triangles": 5916,
+      "font": "Dovah Claw",
+      "sculpt": "Overlapping scales and swept horns"
+    },
+    {
+      "theme": "dragons",
+      "die": "d8",
+      "faces": 8,
+      "rotations": 28,
+      "triangles": 5912,
+      "font": "Dovah Claw",
+      "sculpt": "Overlapping scales and swept horns"
+    },
+    {
+      "theme": "dragons",
+      "die": "d10",
+      "faces": 10,
+      "rotations": 45,
+      "triangles": 8820,
+      "font": "Dovah Claw",
+      "sculpt": "Overlapping scales and swept horns"
+    },
+    {
+      "theme": "dragons",
+      "die": "d100",
+      "faces": 10,
+      "rotations": 45,
+      "triangles": 8820,
+      "font": "Dovah Claw",
+      "sculpt": "Overlapping scales and swept horns"
+    },
+    {
+      "theme": "dragons",
+      "die": "d12",
+      "faces": 12,
+      "rotations": 66,
+      "triangles": 12456,
+      "font": "Dovah Claw",
+      "sculpt": "Overlapping scales and swept horns"
+    },
+    {
+      "theme": "dragons",
+      "die": "d20",
+      "faces": 20,
+      "rotations": 190,
+      "triangles": 12440,
+      "font": "Dovah Claw",
+      "sculpt": "Overlapping scales and swept horns"
+    }
+  ],
+  "fontFamilies": 9,
+  "sculptStyles": 9
+}

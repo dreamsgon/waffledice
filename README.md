@@ -6,6 +6,7 @@ A collection of tabletop projects. Each entry has its own guide, previews, and i
 | --- | --- | --- |
 | [Dreamsgon Dice](docs/tideglass-dice/README.md) | Foundry VTT · Dice So Nice | Eleven complete seven-piece sets, reusable finishes, and character-specific roll effects. |
 | [Mass Effect Dice Collection](https://github.com/dreamsgon/mass-effect-dice) | Foundry VTT · Dice So Nice | Fifteen seven-piece sets with natural-20 animations, from Wrex’s charge to Joker’s Normandy flyby. [Foundry installer manifest](https://github.com/dreamsgon/mass-effect-dice/releases/latest/download/module.json) |
+| [Elder Scrolls Dice](docs/elder-scrolls-dice/README.md) | Foundry VTT 14 · Dice So Nice 6.4.6+ | Nine sculpted seven-piece sets with enlarged d20 symbols, custom colors and nine natural-20 effects. [Foundry installer manifest](https://raw.githubusercontent.com/enigma998/waffledice/main/install/elder-scrolls-dice/module.json) |
 
 ## Dreamsgon Dice
 

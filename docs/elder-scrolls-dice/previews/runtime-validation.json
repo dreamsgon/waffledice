@@ -1,0 +1,88 @@
+{
+  "checks": [
+    {
+      "theme": "dagon",
+      "models": 7,
+      "paletteRenders": 28,
+      "effectChangedPixels": 2073,
+      "cleanup": true,
+      "triggerGuards": true,
+      "concurrentRolls": true
+    },
+    {
+      "theme": "sheogorath",
+      "models": 7,
+      "paletteRenders": 28,
+      "effectChangedPixels": 3679,
+      "cleanup": true,
+      "triggerGuards": true,
+      "concurrentRolls": true
+    },
+    {
+      "theme": "oblivion",
+      "models": 7,
+      "paletteRenders": 28,
+      "effectChangedPixels": 1757,
+      "cleanup": true,
+      "triggerGuards": true,
+      "concurrentRolls": true
+    },
+    {
+      "theme": "imperial-red",
+      "models": 7,
+      "paletteRenders": 28,
+      "effectChangedPixels": 1948,
+      "cleanup": true,
+      "triggerGuards": true,
+      "concurrentRolls": true
+    },
+    {
+      "theme": "stormcloak",
+      "models": 7,
+      "paletteRenders": 28,
+      "effectChangedPixels": 660,
+      "cleanup": true,
+      "triggerGuards": true,
+      "concurrentRolls": true
+    },
+    {
+      "theme": "morrowind",
+      "models": 7,
+      "paletteRenders": 28,
+      "effectChangedPixels": 1479,
+      "cleanup": true,
+      "triggerGuards": true,
+      "concurrentRolls": true
+    },
+    {
+      "theme": "molag-bal",
+      "models": 7,
+      "paletteRenders": 28,
+      "effectChangedPixels": 1736,
+      "cleanup": true,
+      "triggerGuards": true,
+      "concurrentRolls": true
+    },
+    {
+      "theme": "skyrim-nord",
+      "models": 7,
+      "paletteRenders": 28,
+      "effectChangedPixels": 2460,
+      "cleanup": true,
+      "triggerGuards": true,
+      "concurrentRolls": true
+    },
+    {
+      "theme": "dragons",
+      "models": 7,
+      "paletteRenders": 28,
+      "effectChangedPixels": 2160,
+      "cleanup": true,
+      "triggerGuards": true,
+      "concurrentRolls": true
+    }
+  ],
+  "models": 63,
+  "paletteRenders": 252,
+  "dsn": "6.4.6"
+}

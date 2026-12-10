@@ -1,0 +1,79 @@
+{
+  "dagon": {
+    "src": "https://images.uesp.net/b/bc/ON-concept-Prince-Mehrunes_Dagon-emblem.png",
+    "file": "/wiki/File:ON-concept-Prince-Mehrunes_Dagon-emblem.png",
+    "alt": "",
+    "caption": "An emblem representing Mehrunes Dagon",
+    "imageUrl": "https://images.uesp.net/b/bc/ON-concept-Prince-Mehrunes_Dagon-emblem.png",
+    "local": "dagon-reference.png",
+    "page": "https://en.uesp.net/wiki/File:ON-concept-Prince-Mehrunes_Dagon-emblem.png"
+  },
+  "sheogorath": {
+    "src": "https://images.uesp.net/0/05/ON-concept-Prince-Sheogorath-emblem.png",
+    "file": "/wiki/File:ON-concept-Prince-Sheogorath-emblem.png",
+    "alt": "",
+    "caption": "",
+    "imageUrl": "https://images.uesp.net/0/05/ON-concept-Prince-Sheogorath-emblem.png",
+    "local": "sheogorath-reference.png",
+    "page": "https://en.uesp.net/wiki/File:ON-concept-Prince-Sheogorath-emblem.png"
+  },
+  "molag-bal": {
+    "src": "https://images.uesp.net/a/a7/ON-concept-Prince-Molag_Bal-emblem.png",
+    "file": "/wiki/File:ON-concept-Prince-Molag_Bal-emblem.png",
+    "alt": "",
+    "caption": "An emblem representing Molag Bal",
+    "imageUrl": "https://images.uesp.net/a/a7/ON-concept-Prince-Molag_Bal-emblem.png",
+    "local": "molag-bal-reference.png",
+    "page": "https://en.uesp.net/wiki/File:ON-concept-Prince-Molag_Bal-emblem.png"
+  },
+  "imperial-red": {
+    "src": "https://images.uesp.net/thumb/d/d1/SR-banner-Castle_Dour_02.png/200px-SR-banner-Castle_Dour_02.png",
+    "file": "/wiki/File:SR-banner-Castle_Dour_02.png",
+    "alt": "",
+    "caption": "A banner sporting the Imperial Dragon (Skyrim)",
+    "imageUrl": "https://images.uesp.net/thumb/d/d1/SR-banner-Castle_Dour_02.png/200px-SR-banner-Castle_Dour_02.png",
+    "local": "imperial-red-reference.png",
+    "page": "https://en.uesp.net/wiki/File:SR-banner-Castle_Dour_02.png"
+  },
+  "stormcloak": {
+    "src": "https://images.uesp.net/thumb/9/93/SR-banner-Stormcloaks.png/200px-SR-banner-Stormcloaks.png",
+    "file": "/wiki/File:SR-banner-Stormcloaks.png",
+    "alt": "",
+    "caption": "Stormcloak banner",
+    "imageUrl": "https://images.uesp.net/thumb/9/93/SR-banner-Stormcloaks.png/200px-SR-banner-Stormcloaks.png",
+    "local": "stormcloak-reference.png",
+    "page": "https://en.uesp.net/wiki/File:SR-banner-Stormcloaks.png"
+  },
+  "morrowind": {
+    "src": "https://images.uesp.net/thumb/2/28/MW-cover-Morrowind_Box_Art.jpg/200px-MW-cover-Morrowind_Box_Art.jpg",
+    "file": "/wiki/File:MW-cover-Morrowind_Box_Art.jpg",
+    "caption": "Game symbol reference",
+    "imageUrl": "https://images.uesp.net/thumb/2/28/MW-cover-Morrowind_Box_Art.jpg/200px-MW-cover-Morrowind_Box_Art.jpg",
+    "local": "morrowind-reference.jpg",
+    "page": "https://en.uesp.net/wiki/File:MW-cover-Morrowind_Box_Art.jpg"
+  },
+  "skyrim-nord": {
+    "src": "https://images.uesp.net/thumb/5/5f/ON-icon-Nord.png/100px-ON-icon-Nord.png",
+    "file": "/wiki/File:ON-icon-Nord.png",
+    "caption": "Game symbol reference",
+    "imageUrl": "https://images.uesp.net/thumb/5/5f/ON-icon-Nord.png/100px-ON-icon-Nord.png",
+    "local": "skyrim-nord-reference.png",
+    "page": "https://en.uesp.net/wiki/File:ON-icon-Nord.png"
+  },
+  "dragons": {
+    "src": "https://images.uesp.net/f/f1/SR-mapicon-Dragon_Lair.png",
+    "file": "/wiki/File:SR-mapicon-Dragon_Lair.png",
+    "caption": "Game symbol reference",
+    "imageUrl": "https://images.uesp.net/f/f1/SR-mapicon-Dragon_Lair.png",
+    "local": "dragons-reference.png",
+    "page": "https://en.uesp.net/wiki/File:SR-mapicon-Dragon_Lair.png"
+  },
+  "oblivion": {
+    "src": "https://images.uesp.net/thumb/1/19/OB-cover-Oblivion_Box_Art.jpg/200px-OB-cover-Oblivion_Box_Art.jpg",
+    "file": "/wiki/File:OB-cover-Oblivion_Box_Art.jpg",
+    "caption": "Game symbol reference",
+    "imageUrl": "https://images.uesp.net/thumb/1/19/OB-cover-Oblivion_Box_Art.jpg/200px-OB-cover-Oblivion_Box_Art.jpg",
+    "local": "oblivion-reference.jpg",
+    "page": "https://en.uesp.net/wiki/File:OB-cover-Oblivion_Box_Art.jpg"
+  }
+}

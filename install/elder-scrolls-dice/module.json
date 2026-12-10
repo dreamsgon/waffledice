@@ -1,0 +1,33 @@
+{
+  "id": "elder-scrolls-dice",
+  "title": "Elder Scrolls Dice",
+  "description": "Nine individually styled Elder Scrolls dice sets with distinct sculpted details, Google and original numeral fonts, generated material textures, and nine natural-20 effects.",
+  "version": "1.1.0",
+  "authors": [
+    {
+      "name": "Dreamsgon"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.371",
+    "maximum": "14"
+  },
+  "relationships": {
+    "requires": [
+      {
+        "id": "dice-so-nice",
+        "type": "module",
+        "compatibility": {
+          "minimum": "6.4.6"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "elder-scrolls.js"
+  ],
+  "url": "https://github.com/enigma998/waffledice/tree/main/docs/elder-scrolls-dice",
+  "manifest": "https://raw.githubusercontent.com/enigma998/waffledice/main/install/elder-scrolls-dice/module.json",
+  "download": "https://github.com/dreamsgon/waffledice/releases/download/elder-scrolls-v1.1.0/Elder-Scrolls-Dice.zip"
+}

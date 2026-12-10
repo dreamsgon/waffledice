@@ -1,0 +1,56 @@
+[
+  {
+    "theme": "dagon",
+    "font": "Deadlands Cut",
+    "faces": 70,
+    "textureSHA256": "01613a4b19494ba874ef8c596560f12783253c1d4da454223dd17cdd2d5bbc02"
+  },
+  {
+    "theme": "sheogorath",
+    "font": "Almendra SC",
+    "faces": 70,
+    "textureSHA256": "cc35faa27826dfa8e9b53bffcae9853cbec996fcca997538e07761f3defbd8ea"
+  },
+  {
+    "theme": "oblivion",
+    "font": "Pirata One",
+    "faces": 70,
+    "textureSHA256": "b5c20e7b0ead0fa4bd9badfff6bdc04e7aaebdd64efd3dcfdac5a3baf7b7d02d"
+  },
+  {
+    "theme": "imperial-red",
+    "font": "Cinzel Decorative Bold",
+    "faces": 70,
+    "textureSHA256": "5e8ca8a44dac9067cd24f6e70b3fd10273ca2c197e339261d153597a26b45614"
+  },
+  {
+    "theme": "stormcloak",
+    "font": "Windhelm Iron",
+    "faces": 70,
+    "textureSHA256": "52c2de82d0af14158ae0213c957dcd53a5fa76679cb002252ddd01c734b33695"
+  },
+  {
+    "theme": "morrowind",
+    "font": "Uncial Antiqua",
+    "faces": 70,
+    "textureSHA256": "dd8e9f5a351dd92b40b84a31dc0ad7f0e61b2e78e0dcb6e7cf969dc2d7588063"
+  },
+  {
+    "theme": "molag-bal",
+    "font": "Coldharbour Links",
+    "faces": 70,
+    "textureSHA256": "d8c9afaa0ecf3628d0719d741254cfd7ed65f359283834db745cba7295de5dfe"
+  },
+  {
+    "theme": "skyrim-nord",
+    "font": "Metamorphous",
+    "faces": 70,
+    "textureSHA256": "a966f3f866b120b3787542df8359101b2ffb39e6cf4636f6478206be263edcb5"
+  },
+  {
+    "theme": "dragons",
+    "font": "Dovah Claw",
+    "faces": 70,
+    "textureSHA256": "446a6a1df64e51fa2de0d956bde16dd26b8746b4714041b23f9ab1a334f1fc9c"
+  }
+]
